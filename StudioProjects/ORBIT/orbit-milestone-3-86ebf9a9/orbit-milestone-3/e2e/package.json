@@ -1,0 +1,1 @@
+{"name":"orbit-e2e","private":true,"type":"module","scripts":{"test":"node run.js"},"devDependencies":{"playwright-core":"^1.66.0"}}

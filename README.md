@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ORBIT
 Codeforces skill map for students, with an opt-in coach matrix. Written during the BATU Judge Hackathon sprint.
 
@@ -43,3 +44,6 @@ Sync uses only the public Codeforces API, rate limited within the server process
 
 ## Windows / macOS
 Not tested. `scripts/local-memgraph.sh` is Linux-only. Run Memgraph with Docker instead (`docker run -p 127.0.0.1:7687:7687 memgraph/memgraph`, see https://memgraph.com/docs/getting-started/install-memgraph/docker), set `MEMGRAPH_URL=bolt://127.0.0.1:7687`, and follow the manual steps in `e2e/README.md`. Node and the Chrome path (`CHROME_PATH`) are your responsibility there.
+=======
+"# ORBIT" 
+>>>>>>> 3bcbdee839cc8b2b3fd8ab879215902f80f104b9
